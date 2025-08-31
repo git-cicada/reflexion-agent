@@ -1,0 +1,18 @@
+1- Setup the pipenv environment
+2- Add the env file
+3- pipenv install packages langchain, langchain-opani, langgraph, dotenv
+4- create main.py file 
+5- Implement Actor Agent
+    - Added chains.py with prompt templates for generating detailed answers
+    - Created schemas.py with Pydantic models for structured data handling
+    (Basically Actor going to generate first draft of the essay with some critique and searc query)
+6- Implement Revisor Agent
+    - Added ReviseAnswer class to schemas.py for improved response structure
+    - Updated chain prompts to incorporate critique and citation requirements
+7- Create Tools Node
+    - Integrated search functionality to enhance response accuracy
+    - Added required dependencies for the complete graph workflow
+8- Implement the complete MessageGraph
+    - Connected Actor and Revisor agents in a complete LangGraph workflow
+    - Defined graph nodes for drafting, tool execution, and revision
+    - Established state management and conditional edge routing for reflection
